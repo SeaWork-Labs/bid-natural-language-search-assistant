@@ -1,0 +1,6 @@
+{
+  "display_name": "招投标自然语言搜索助手",
+  "display_name_en": "Natural-Language Bid Search Assistant",
+  "description_zh": "面向不想学习检索字段的用户，把一句口语化的招投标查询需求翻译成可执行条件：先按主体、标的、动作、范围、时间、排除六要素拆解意图，调用世舶科技招投标数据 API 的自然语言条件重写接口转成时间、关键词、主体、行业与地区条件，再把重写结果回译成人话与用户确认，随后用 AI 专用搜索取回命中公告，输出公告清单、原文链接与本次理解口径，并支持多轮追问逐步收敛。",
+  "description_en": "Translates an everyday-language request about bidding and tender notices into executable search filters: breaks it down into subject, item, action, scope, time and exclusions, calls the Shibo bidding data API natural-language query-rewrite endpoint to turn the original wording into time, keyword, party, industry and region conditions, reads the rewritten conditions back to the user for confirmation, then runs the AI dedicated search and returns a notice list, original source links and the interpreted criteria, supporting multi-turn refinement."
+}

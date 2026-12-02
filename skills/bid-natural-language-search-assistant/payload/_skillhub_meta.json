@@ -1,0 +1,18 @@
+{
+  "examples_zh": [
+    "我想找最近一个月武汉医院采购的病床，不要维修的，能查吗？",
+    "帮我看看这阵子湖北有哪些工程类的项目在招标？",
+    "你把我这句话理解成什么检索条件了？先给我看看再查行吗？",
+    "我们做电梯的，最近有没有带电梯采购的项目？",
+    "上个月全国五千万以上的中标结果有哪些？",
+    "我说的是「救护车」，能按我的原词查、不要换成别的车吗？"
+  ],
+  "examples_en": [
+    "Can you find hospital bed procurement in Wuhan over the last month, excluding maintenance?",
+    "Which engineering projects have been tendered in Hubei recently?",
+    "What search conditions did you interpret from my wording — can I see them before you run it?",
+    "We make elevators — are there any projects with elevator procurement lately?",
+    "Which award results above 50 million yuan were published nationwide last month?",
+    "I said \"ambulance\" — can you search with my exact wording instead of substituting other vehicles?"
+  ]
+}
